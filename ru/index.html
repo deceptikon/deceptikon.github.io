@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Резюме - Алексей Медведев</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+            rel="stylesheet"
+        />
+        <style>
+            :root {
+                --font-main:
+                    "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI",
+                    Roboto, sans-serif;
+                --color-primary: #10b981; /* Green-500 */
+                --color-text-main: #111827; /* Gray-900 */
+                --color-text-muted: #4b5563; /* Gray-600 */
+                --bg-body: #f3f4f6;
+                --bg-card: #ffffff;
+                --bg-sidebar: #f9fafb;
+            }
+
+            body {
+                font-family: var(--font-main);
+                line-height: 1.5;
+                background-color: var(--bg-body);
+                background-image: radial-gradient(#e5e7eb 1px, transparent 1px);
+                background-size: 20px 20px;
+                color: var(--color-text-main);
+            }
+
+            /* Вынос общих стилей */
+            .cv-container {
+                max-width: 64rem; /* 1024px (max-w-5xl) */
+                margin-left: auto;
+                margin-right: auto;
+                background-color: var(--bg-card);
+                box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+                border-radius: 0.75rem;
+                overflow: hidden;
+                display: flex;
+                flex-direction: column;
+                min-height: 297mm; /* A4 height */
+            }
+
+            @media (min-width: 768px) {
+                .cv-container {
+                    flex-direction: row;
+                }
+            }
+
+            .sidebar {
+                background-color: var(--bg-sidebar);
+                width: 100%;
+                padding: 2rem;
+                border-right: 1px solid #f1f5f9;
+            }
+            @media (min-width: 768px) {
+                .sidebar {
+                    width: 33.333333%;
+                }
+            }
+
+            .main-content {
+                width: 100%;
+                padding: 2.5rem;
+            }
+            @media (min-width: 768px) {
+                .main-content {
+                    width: 66.666667%;
+                }
+            }
+
+            .experience-item {
+                border-left: 2px solid #e5e7eb;
+                padding-left: 1.5rem;
+                position: relative;
+                margin-bottom: 1.5rem;
+            }
+            .experience-item::before {
+                content: "";
+                position: absolute;
+                left: -5px;
+                top: 6px;
+                width: 8px;
+                height: 8px;
+                border-radius: 50%;
+                background: var(--color-primary);
+            }
+
+            .tag {
+                display: inline-block;
+                padding: 0.25rem 0.5rem;
+                background: white;
+                border: 1px solid #e2e8f0;
+                border-radius: 0.25rem;
+                font-size: 0.65rem;
+                font-weight: 700;
+                text-transform: uppercase;
+            }
+
+            /* Стили для печати */
+            @media print {
+                .no-print {
+                    display: none !important;
+                }
+                body {
+                    background: white;
+                    padding: 0;
+                    background-image: none;
+                }
+                .cv-container {
+                    box-shadow: none;
+                    border-radius: 0;
+                    width: 100%;
+                    max-width: 100%;
+                    margin: 0;
+                    min-height: auto;
+                }
+                .sidebar {
+                    background-color: #fafafa !important;
+                    border-right: 1px solid #eee;
+                }
+                .main-content {
+                    padding: 1.5rem;
+                }
+                .experience-item {
+                    margin-bottom: 1rem;
+                }
+            }
+        </style>
+    </head>
+    <body class="p-0 md:p-8">
+        <!-- Переключатель языка -->
+        <div
+            class="max-w-4xl mx-auto flex justify-end mb-4 no-print px-4 md:px-0"
+        >
+            <a
+                href="/"
+                class="flex items-center gap-2 bg-white px-4 py-2 rounded-lg shadow-sm border border-gray-200 hover:border-emerald-500 transition-all text-sm font-semibold text-gray-700"
+            >
+                🇺🇸 English
+            </a>
+        </div>
+
+        <div class="cv-container">
+            <!-- Сайдбар -->
+            <aside class="sidebar flex flex-col">
+                <div class="text-center md:text-left mb-8">
+                    <div
+                        class="w-32 h-32 mx-auto md:mx-0 bg-gray-200 rounded-full mb-4 border-4 border-white shadow-lg overflow-hidden"
+                    >
+                        <img
+                            src="https://avatars.githubusercontent.com/u/10824151?v=4"
+                            alt="Алексей Медведев"
+                            class="w-full h-full object-cover"
+                        />
+                    </div>
+
+                    <h1
+                        class="text-2xl font-extrabold text-gray-900 tracking-tight leading-tight uppercase"
+                    >
+                        Алексей Медведев
+                    </h1>
+                    <p
+                        class="text-emerald-600 font-extrabold tracking-widest text-[10px] mt-2 uppercase"
+                    >
+                        Product-Oriented Architect
+                    </p>
+
+                    <div
+                        class="mt-4 space-y-1 text-xs text-gray-500 font-medium"
+                    >
+                        <p>Бишкек, Кыргызстан</p>
+                        <p>41 год | Опыт: 20 лет</p>
+                    </div>
+                </div>
+
+                <section class="mb-8">
+                    <h2
+                        class="text-[10px] uppercase tracking-widest font-extrabold text-gray-400 mb-4 border-b pb-1"
+                    >
+                        Контакты
+                    </h2>
+                    <ul class="text-xs space-y-3 font-medium">
+                        <li class="flex items-center gap-3">
+                            <span class="opacity-50">📧</span>
+                            <a
+                                href="mailto:lexx.kg@gmail.com"
+                                class="hover:text-emerald-600 transition"
+                                >lexx.kg@gmail.com</a
+                            >
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="opacity-50">📱</span>
+                            <span>+996 555 993906</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="opacity-50">✈️</span>
+                            <a
+                                href="https://t.me/Deceptikon"
+                                class="hover:text-emerald-600 transition"
+                                >t.me/Deceptikon</a
+                            >
+                        </li>
+                    </ul>
+                </section>
+
+                <section class="mb-8">
+                    <h2
+                        class="text-[10px] uppercase tracking-widest font-extrabold text-gray-400 mb-4 border-b pb-1"
+                    >
+                        Технологии
+                    </h2>
+                    <div class="flex flex-wrap gap-1.5">
+                        <span class="tag">Next.js</span>
+                        <span class="tag">Vue 3</span>
+                        <span class="tag">Node.js</span>
+                        <span class="tag">Django</span>
+                        <span class="tag">PostgreSQL</span>
+                        <span class="tag">GraphQL</span>
+                        <span class="tag">Proxmox</span>
+                        <span class="tag">K8s</span>
+                        <span class="tag">RAG / AI</span>
+                    </div>
+                </section>
+
+                <section class="mt-auto pt-8">
+                    <h2
+                        class="text-[10px] uppercase tracking-widest font-extrabold text-gray-400 mb-4 border-b pb-1"
+                    >
+                        Образование
+                    </h2>
+                    <p class="text-xs font-bold text-gray-800">
+                        Сертификация CCNA
+                    </p>
+                    <p class="text-[10px] text-gray-500">Cisco Academy, 2024</p>
+                    <p class="text-[10px] text-gray-400 mt-2 italic">
+                        Авиастроение (METU, Анкара).
+                    </p>
+                </section>
+            </aside>
+
+            <!-- Основной контент -->
+            <main class="main-content">
+                <section class="mb-8">
+                    <h2
+                        class="text-lg font-extrabold text-gray-900 mb-3 uppercase tracking-tight"
+                    >
+                        Продуктовая философия
+                    </h2>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        Я создаю софт, который живет. С 20-летним опытом в
+                        индустрии я прошел путь от кодинга до
+                        <strong>полного технического владения продуктом</strong
+                        >. Моя специализация — «миссии по спасению»: реанимация
+                        легаси-кода, запуск сложных MVP и доведение их до
+                        продакшна. Эксперт в объединении инфраструктурных
+                        решений (hardware) с современными масштабируемыми
+                        веб-сервисами.
+                    </p>
+                </section>
+
+                <section class="mb-8">
+                    <h2
+                        class="text-lg font-extrabold text-gray-900 mb-6 border-l-4 border-emerald-500 pl-4 uppercase tracking-tight"
+                    >
+                        Опыт работы
+                    </h2>
+
+                    <div class="space-y-6">
+                        <!-- Tamga -->
+                        <div class="experience-item">
+                            <div class="flex justify-between items-baseline">
+                                <h3 class="font-bold text-gray-900 text-sm">
+                                    Tamga (CRM) — Product Lead
+                                </h3>
+                                <span
+                                    class="text-[10px] font-bold text-gray-400 uppercase"
+                                    >Наст. время</span
+                                >
+                            </div>
+                            <p class="text-[13px] text-gray-600 mt-1">
+                                Реанимировал проект, готовый на 30%. Полностью
+                                переписал стек (Next.js/Django) и вывел в
+                                продакшн в одиночку, используя пайплайны с
+                                AI-агентами.
+                            </p>
+                        </div>
+
+                        <!-- KZTJ -->
+                        <div class="experience-item">
+                            <div class="flex justify-between items-baseline">
+                                <h3 class="font-bold text-gray-900 text-sm">
+                                    Кыргыз Темир Жолу — Ведущий сисадмин
+                                </h3>
+                                <span
+                                    class="text-[10px] font-bold text-gray-400 uppercase"
+                                    >2024 - 2026</span
+                                >
+                            </div>
+                            <p class="text-[13px] text-gray-600 mt-1">
+                                Управление критической гос-инфраструктурой:
+                                мейнфреймы Hercules, виртуализация Proxmox и
+                                сетевая безопасность CCNA.
+                            </p>
+                        </div>
+
+                        <!-- Mad Devs -->
+                        <div class="experience-item">
+                            <div class="flex justify-between items-baseline">
+                                <h3 class="font-bold text-gray-900 text-sm">
+                                    Mad Devs — Senior Software Engineer
+                                </h3>
+                                <span
+                                    class="text-[10px] font-bold text-gray-400 uppercase"
+                                    >2016 - 2023</span
+                                >
+                            </div>
+                            <div
+                                class="grid grid-cols-1 md:grid-cols-2 gap-x-4 gap-y-2 mt-2"
+                            >
+                                <p class="text-[11px] text-gray-600">
+                                    <strong>Zentist.io:</strong> Стабилизация
+                                    легаси для инвестиционного раунда.
+                                </p>
+                                <p class="text-[11px] text-gray-600">
+                                    <strong>Teacherly.io:</strong> Интерактивный
+                                    WebSocket канвас с нуля.
+                                </p>
+                                <p class="text-[11px] text-gray-600">
+                                    <strong>TriggerMesh:</strong> Визуальный
+                                    конструктор для K8s/Serverless.
+                                </p>
+                                <p class="text-[11px] text-gray-600">
+                                    <strong>KickICO:</strong> Интерфейс
+                                    торгового терминала криптобиржи.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Avisa -->
+                        <div class="experience-item">
+                            <div class="flex justify-between items-baseline">
+                                <h3 class="font-bold text-gray-900 text-sm">
+                                    Avisa Ltd — CTO / Team Lead
+                                </h3>
+                                <span
+                                    class="text-[10px] font-bold text-gray-400 uppercase"
+                                    >2013 - 2015</span
+                                >
+                            </div>
+                            <p class="text-[13px] text-gray-600 mt-1">
+                                Руководство командой из 8 человек. Создание
+                                платформ аукционов, недвижимости и
+                                такси-сервисов (Symfony/Laravel).
+                            </p>
+                        </div>
+
+                        <!-- Ранний период -->
+                        <div class="experience-item">
+                            <div class="flex justify-between items-baseline">
+                                <h3 class="font-bold text-gray-900 text-sm">
+                                    Legacy & ISP Period
+                                </h3>
+                                <span
+                                    class="text-[10px] font-bold text-gray-400 uppercase"
+                                    >2005 - 2012</span
+                                >
+                            </div>
+                            <p class="text-[13px] text-gray-600 mt-1">
+                                Работа в Megaline ISP (BitTorrent, порталы) и
+                                DMSoft (MS Access to Web, шаблоны ThemeForest).
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <section
+                    class="bg-gray-50 p-5 rounded-xl border border-gray-100 relative overflow-hidden"
+                >
+                    <div
+                        class="absolute right-0 top-0 p-2 text-[32px] opacity-10 font-black"
+                    >
+                        R&D
+                    </div>
+                    <h2
+                        class="text-sm font-extrabold text-gray-900 mb-2 flex items-center gap-2 uppercase tracking-tighter"
+                    >
+                        <span
+                            class="w-2 h-2 bg-emerald-500 rounded-full animate-pulse"
+                        ></span>
+                        Текущие исследования
+                    </h2>
+                    <p class="text-xs text-gray-600 leading-relaxed">
+                        Разработка локальных **MCP (Model Context Protocol)**
+                        серверов на **pgvector** и **Ollama**. Внедрение
+                        RAG-пайплайнов для глубокого архитектурного анализа
+                        кода.
+                    </p>
+                </section>
+            </main>
+        </div>
+
+        <div class="max-w-4xl mx-auto text-center mt-8 no-print pb-10">
+            <button
+                onclick="window.print()"
+                class="bg-gray-900 text-white px-10 py-3 rounded-xl font-bold shadow-xl hover:bg-black hover:-translate-y-1 transition-all uppercase text-xs tracking-widest"
+            >
+                Печать в PDF
+            </button>
+        </div>
+    </body>
+</html>

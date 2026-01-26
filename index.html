@@ -1,185 +1,367 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-<head>
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>CV - Alexei Medvedev</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+        <style>
+            @import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap");
+            body {
+                font-family: "Inter", sans-serif;
+                line-height: 1.4;
+                background-color: #f3f4f6;
+                background-image: radial-gradient(#e5e7eb 1px, transparent 1px);
+                background-size: 20px 20px;
+            }
+            @media print {
+                .no-print {
+                    display: none;
+                }
+                body {
+                    background: white;
+                    color: black;
+                    font-size: 10px;
+                    background-image: none;
+                }
+                .container-wrapper {
+                    margin: 0;
+                    padding: 0;
+                    box-shadow: none;
+                    border-radius: 0;
+                }
+                .sidebar {
+                    background-color: #f9fafb !important;
+                }
+            }
+            .sidebar {
+                background-color: #f9fafb;
+            }
+            .experience-item {
+                border-left: 2px solid #e5e7eb;
+                padding-left: 1.5rem;
+                position: relative;
+            }
+            .experience-item::before {
+                content: "";
+                position: absolute;
+                left: -5px;
+                top: 5px;
+                width: 8px;
+                height: 8px;
+                border-radius: 50%;
+                background: #10b981;
+            }
+        </style>
+    </head>
+    <body class="p-4 md:p-10">
+        <!-- Language Switcher -->
+        <div class="max-w-5xl mx-auto flex justify-end mb-4 no-print">
+            <a
+                href="/ru"
+                class="flex items-center gap-2 bg-white px-4 py-2 rounded-lg shadow-sm border border-gray-200 hover:border-green-500 transition-all text-sm font-semibold text-gray-700"
+            >
+                🇷🇺 По-русски
+            </a>
+        </div>
 
-	<title>Alexei Medvedev | Web developer, Software engineer</title>
-	<meta http-equiv="content-type" content="text/html; charset=utf-8" />
+        <div
+            class="container-wrapper max-w-5xl mx-auto bg-white shadow-2xl rounded-xl overflow-hidden flex flex-col md:flex-row min-h-[1120px]"
+        >
+            <!-- Left Sidebar -->
+            <aside
+                class="w-full md:w-1/3 sidebar p-8 border-r border-gray-100 flex flex-col"
+            >
+                <div class="text-center md:text-left mb-8">
+                    <!-- Profile Photo -->
+                    <div
+                        class="w-32 h-32 mx-auto md:mx-0 bg-gray-200 rounded-full mb-4 border-4 border-white shadow-lg overflow-hidden relative"
+                    >
+                        <img
+                            src="https://avatars.githubusercontent.com/u/10824151?v=4"
+                            alt="Alexei Medvedev"
+                            class="w-full h-full object-cover"
+                        />
+                    </div>
 
-	<meta name="keywords" content="" />
-	<meta name="description" content="" />
+                    <h1
+                        class="text-3xl font-bold text-gray-900 tracking-tight leading-tight"
+                    >
+                        Alexei Medvedev
+                    </h1>
+                    <p
+                        class="text-green-600 font-bold uppercase tracking-wider text-xs mt-2"
+                    >
+                        Product-Oriented Architect
+                    </p>
+                    <div class="mt-4 space-y-1 text-sm text-gray-500">
+                        <p>Bishkek, Kyrgyzstan</p>
+                        <p>41 years old | 20 Years Exp</p>
+                    </div>
+                </div>
 
-	<link rel="stylesheet" type="text/css" href="css/reset-fonts-grids.css" media="all" />
-	<link rel="stylesheet" type="text/css" href="css/resume.css" media="all" />
+                <section class="mb-8">
+                    <h2
+                        class="text-xs uppercase tracking-widest font-bold text-gray-400 mb-4 border-b pb-1"
+                    >
+                        Contact
+                    </h2>
+                    <ul class="text-xs space-y-3">
+                        <li class="flex items-center gap-3">
+                            <span class="text-gray-400">📧</span>
+                            <a
+                                href="mailto:lexx.kg@gmail.com"
+                                class="hover:text-green-600 transition"
+                                >lexx.kg@gmail.com</a
+                            >
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="text-gray-400">📱</span>
+                            <span>+996 555 993906</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="text-gray-400">✈️</span>
+                            <a
+                                href="https://t.me/Deceptikon"
+                                class="hover:text-green-600 transition"
+                                >t.me/Deceptikon</a
+                            >
+                        </li>
+                    </ul>
+                </section>
 
-</head>
-<body>
+                <section class="mb-8">
+                    <h2
+                        class="text-xs uppercase tracking-widest font-bold text-gray-400 mb-4 border-b pb-1"
+                    >
+                        Primary Stack
+                    </h2>
+                    <div class="flex flex-wrap gap-2">
+                        <span
+                            class="px-2 py-1 bg-white border border-gray-200 rounded text-[10px] font-bold"
+                            >Next.js</span
+                        >
+                        <span
+                            class="px-2 py-1 bg-white border border-gray-200 rounded text-[10px] font-bold"
+                            >Vue 3</span
+                        >
+                        <span
+                            class="px-2 py-1 bg-white border border-gray-200 rounded text-[10px] font-bold"
+                            >Node.js</span
+                        >
+                        <span
+                            class="px-2 py-1 bg-white border border-gray-200 rounded text-[10px] font-bold"
+                            >Django</span
+                        >
+                        <span
+                            class="px-2 py-1 bg-white border border-gray-200 rounded text-[10px] font-bold"
+                            >PostgreSQL</span
+                        >
+                        <span
+                            class="px-2 py-1 bg-white border border-gray-200 rounded text-[10px] font-bold"
+                            >GraphQL</span
+                        >
+                        <span
+                            class="px-2 py-1 bg-white border border-gray-200 rounded text-[10px] font-bold"
+                            >Proxmox</span
+                        >
+                        <span
+                            class="px-2 py-1 bg-white border border-gray-200 rounded text-[10px] font-bold"
+                            >K8s</span
+                        >
+                        <span
+                            class="px-2 py-1 bg-white border border-gray-200 rounded text-[10px] font-bold"
+                            >RAG / AI</span
+                        >
+                    </div>
+                </section>
 
-<div id="doc2" class="yui-t7">
-	<div id="inner">
+                <section class="mt-auto">
+                    <h2
+                        class="text-xs uppercase tracking-widest font-bold text-gray-400 mb-4 border-b pb-1"
+                    >
+                        Education
+                    </h2>
+                    <p class="text-sm font-bold text-gray-800">
+                        CCNA Certified Training
+                    </p>
+                    <p class="text-xs text-gray-500">Cisco Academy, 2024</p>
+                    <p class="text-xs text-gray-400 mt-2 italic">
+                        Aerospace Engineering (METU, Ankara).
+                    </p>
+                </section>
+            </aside>
 
-		<div id="hd">
-			<div class="yui-gc">
-				<div class="yui-u first">
-					<div class="avatar">
-						<img src="https://avatars.githubusercontent.com/u/10824151?v=4" alt="Alexei Medvedev" />
-					</div>
-					<h1>Alexei Medvedev</h1>
-					<h2>Senior Software Engineer</h2>
-				</div>
+            <!-- Main Content -->
+            <main class="w-full md:w-2/3 p-8 md:p-10">
+                <section class="mb-8">
+                    <h2 class="text-xl font-bold text-gray-900 mb-3">
+                        Product Philosophy
+                    </h2>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                        I build software that survives. With 20 years of
+                        experience, I've evolved from pure coding to
+                        <strong>full technical product ownership</strong>. My
+                        specialty is "Rescue Missions": reviving legacy code,
+                        launching complex MVPs, and driving them to production.
+                        Expert in bridging hardware infrastructure with modern
+                        scalable web services.
+                    </p>
+                </section>
 
-				<div class="yui-u">
-					<div class="contact-info">
-						<h3><a id="pdf" href="https://t.me/deceptikon" target="_blank">Contact me in Telegram</a></h3>
-						<small>- or -</small>
-						<h3>e-mail to: <a href="mailto:lexx.kg@gmail.com">lexx.kg@gmail.com</a></h3>
-					</div><!--// .contact-info -->
-				</div>
-			</div><!--// .yui-gc -->
-		</div><!--// hd -->
+                <section class="mb-8">
+                    <h2
+                        class="text-xl font-bold text-gray-900 mb-6 border-l-4 border-green-500 pl-4"
+                    >
+                        Professional Experience
+                    </h2>
 
-		<div id="bd">
-			<div id="yui-main">
-				<div class="yui-b">
+                    <div class="space-y-8">
+                        <!-- Tamga -->
+                        <div class="experience-item">
+                            <div class="flex justify-between items-baseline">
+                                <h3 class="font-bold text-gray-900 text-base">
+                                    Tamga (Salon Chain CRM) — Product Lead
+                                </h3>
+                                <span class="text-xs font-bold text-gray-400"
+                                    >Present</span
+                                >
+                            </div>
+                            <p class="text-xs text-gray-600 mt-1">
+                                Successfully rescued a project at 30%
+                                completion. Rewrote the stack (Next.js/Django)
+                                and launched to production solo using AI-agent
+                                workflows.
+                            </p>
+                        </div>
 
-					<div class="yui-gf">
-						<div class="yui-u first">
-							<h2>Profile</h2>
-						</div>
-						<div class="yui-u">
-							<p class="enlarge">
-								Offering effective solutions for complex problems
-							</p>
-						</div>
-					</div><!--// .yui-gf -->
+                        <!-- KZTJ -->
+                        <div class="experience-item">
+                            <div class="flex justify-between items-baseline">
+                                <h3 class="font-bold text-gray-900 text-base">
+                                    Kyrgyz Railways — Lead Sysadmin
+                                </h3>
+                                <span class="text-xs font-bold text-gray-400"
+                                    >Dec 2024 - Jan 2026</span
+                                >
+                            </div>
+                            <p class="text-xs text-gray-600 mt-1">
+                                Managed critical state infrastructure: Hercules
+                                mainframes, Proxmox virtualization, and
+                                CCNA-level network security.
+                            </p>
+                        </div>
 
-					<div class="yui-gf">
-						<div class="yui-u first">
-							<h2>Skills</h2>
-						</div>
-						<div class="yui-u">
+                        <!-- Mad Devs -->
+                        <div class="experience-item">
+                            <div class="flex justify-between items-baseline">
+                                <h3 class="font-bold text-gray-900 text-base">
+                                    Mad Devs — Senior Software Engineer
+                                </h3>
+                                <span class="text-xs font-bold text-gray-400"
+                                    >2016 - 2023</span
+                                >
+                            </div>
+                            <div
+                                class="grid grid-cols-1 md:grid-cols-2 gap-x-4 gap-y-2 mt-2"
+                            >
+                                <p class="text-[11px] text-gray-600">
+                                    <strong>Zentist.io:</strong> Saved
+                                    California fintech from legacy collapse;
+                                    secured funding round.
+                                </p>
+                                <p class="text-[11px] text-gray-600">
+                                    <strong>Teacherly.io:</strong> Built custom
+                                    WebSocket interactive canvas (PowerPoint
+                                    alternative) from scratch.
+                                </p>
+                                <p class="text-[11px] text-gray-600">
+                                    <strong>TriggerMesh:</strong> Visual data
+                                    flow designer for K8s/Serverless
+                                    environments.
+                                </p>
+                                <p class="text-[11px] text-gray-600">
+                                    <strong>KickICO:</strong> Developed trading
+                                    terminal UI and crypto exchange frontend.
+                                </p>
+                            </div>
+                        </div>
 
-								<div class="talent big">
-									<h2>Problem-solving skills</h2>
-									<p>Has rich experience in various software design cases, ability to plan and implement whole process, offering solutions for different business cases.</p>
-								</div>
+                        <!-- Avisa -->
+                        <div class="experience-item">
+                            <div class="flex justify-between items-baseline">
+                                <h3 class="font-bold text-gray-900 text-base">
+                                    Avisa Ltd — CTO / Software Engineer
+                                </h3>
+                                <span class="text-xs font-bold text-gray-400"
+                                    >2013 - 2015</span
+                                >
+                            </div>
+                            <p class="text-xs text-gray-600 mt-1">
+                                Led a team of 8 developers. Built
+                                high-complexity platforms: online auctions,
+                                real-estate portals, and taxi dispatch systems
+                                (Symfony/Laravel).
+                            </p>
+                        </div>
 
-								<div class="talent big">
-									<h2>Architecting skills</h2>
-									<p>Skilled at designing app structure, ability to convert idea/goal to software from scratch.</p>
-								</div>
+                        <!-- Early Career / Legacy -->
+                        <div class="experience-item">
+                            <div class="flex justify-between items-baseline">
+                                <h3 class="font-bold text-gray-900 text-base">
+                                    Legacy Period (ISP & Web Dev)
+                                </h3>
+                                <span class="text-xs font-bold text-gray-400"
+                                    >2005 - 2012</span
+                                >
+                            </div>
+                            <p class="text-xs text-gray-600 mt-1">
+                                <strong>Megaline ISP:</strong> Supported
+                                multimedia portals and BitTorrent trackers.
+                                <strong>DMSoft:</strong> Developed custom
+                                Access-to-Web converters and ThemeForest
+                                templates (Kohana/PHP/MS Access).
+                            </p>
+                        </div>
+                    </div>
+                </section>
 
-								<div class="talent big">
-									<h2>Leading skills</h2>
-									<p>Ability to lead a group of developers, good at writing epic-stories-tasks.</p>
-								</div>
+                <section
+                    class="bg-gray-50 p-6 rounded-xl border border-gray-100 relative overflow-hidden"
+                >
+                    <div
+                        class="absolute right-0 top-0 p-2 text-[40px] opacity-10 font-bold"
+                    >
+                        AI
+                    </div>
+                    <h2
+                        class="text-lg font-bold text-gray-900 mb-3 flex items-center gap-2"
+                    >
+                        <span
+                            class="w-2 h-2 bg-blue-500 rounded-full animate-pulse"
+                        ></span>
+                        Current R&D
+                    </h2>
+                    <p class="text-sm text-gray-600 leading-relaxed">
+                        Developing local **MCP (Model Context Protocol)**
+                        servers using **pgvector** and **Ollama**. Implementing
+                        RAG pipelines to align local knowledge bases with LLMs
+                        for architectural analysis.
+                    </p>
+                </section>
+            </main>
+        </div>
 
-						</div>
-					</div><!--// .yui-gf -->
-					<div class="yui-gf">
-						<div class="yui-u first">
-							<h2>Technical</h2>
-						</div>
-						<div class="yui-u">
-							<ul class="talent">
-								<li>JavaScript (ReactJS/VueJS/NodeJS)</li>
-								<li>Python (Flask/Django)</li>
-								<li>PHP (Symfony/Laravel/Kohana)</li>
-								<li class="last">CI/CD pipelines</li>
-							</ul>
-
-							<ul class="talent">
-								<li>REST API, GraphQL API</li>
-								<li>SQL programming</li>
-								<li>Wordpress themes/plugins</li>
-								<li class="last">Google Cloud/AWS</li>
-							</ul>
-
-							<ul class="talent">
-									<li>Advanced Linux user</li>
-									<li>Shell scripting</li>
-									<li>Docker/vagrant containerization</li>
-									<li class="last">Kubernetes basics</li>
-							</ul>
-						</div>
-					</div><!--// .yui-gf-->
-
-					<div class="yui-gf">
-
-						<div class="yui-u first">
-							<h2>Experience</h2>
-						</div><!--// .yui-u -->
-
-						<div class="yui-u">
-
-							<div class="job">
-								<h2><a href="https://optimabank.kg" target="_blank">Optima Bank LLC</a></h2>
-								<h3>Senior Frontend Developer</h3>
-								<h4>2024</h4>
-								<p class="stack">Stack: Vue2, Vue3, NodeJS, TypeScript, Micro front-end, GraphQL, CI/CD</p>
-								<p>Development of internal solutions for bank operationists and tools for it - fake mock api server, using graphql schemas and openapi specs, drag-n-drop for electronic document flow tree, npm package for UI components lib for better reusage across microfronts </p>
-							</div>
-
-							<div class="job">
-								<h2><a href="https://maddevs.io" target="_blank">Mad Devs Ltd</a></h2>
-								<h3>Senior Software Engineer</h3>
-								<h4>2016-2023</h4>
-								<p class="stack">Stack: Python (Django, Flask), JS (Angular, ReactJS, React-Native, VueJS/Vuetify, NodeJS, TypeScript), GraphQL, PostgreSQL, MySQL, MongoDB, Redis, Celery, CI/CD, Docker, Kubernetes, AWS, Google Cloud</p>
-								<p>Development of a higher-complexity web apps, such as frontend for cloud-native event-driven integration platform, cryptocurrency trade terminal, interactive drag-n-drop educational canvas, payments processing public bank app, supporting and adding modules for taxi service, online dentist appointment and diagnostic system </p>
-							</div>
-
-							<div class="job">
-								<h2><a href="http://avisa.kg" target="_blank">Avisa Ltd</a></h2>
-								<h3>Chief Technical Officer, Software Engineer</h3>
-								<h4>2013-2015</h4>
-								<p class="stack">Stack: PHP (Symfony, Laravel), JS (jQuery), Wordpress, Drupal, PostgreSQL, CI/CD</p>
-								<p>Creating online auction website, apartment sale/rental service website, taxi service project development, multiple Wordpress/Drupal based websites, creating and leading a team of 8 developers.</p>
-							</div>
-
-							<div class="job">
-								<h2><a href="http://megaline.kg" target="_blank">Megaline ISP</a></h2>
-								<h3>Web developer</h3>
-								<h4>2011-2012</h4>
-								<p class="stack">Stack: PHP, JS (jQuery), Wordpress, MySQL</p>
-								<p>Supporting company's multimedia projects, such as bittorent tracker, multimedia portal, file and image storage services etc., creating Wordpress themes and plugins, developing e-commerce websites with Wordpress.</p>
-							</div>
-
-
-							<div class="job last">
-								<h2><a href="http://www.dmsofttech.com/" target="_blank">DMSoft Technologies</a></h2>
-								<h3>Web developer</h3>
-								<h4>2005-2011</h4>
-								<p class="stack">Stack: PHP (Kohana), JS (jQuery), Wordpress, MS Access, MySQL</p>
-								<p>Creation and further support of several company products websites, developing web-part of Access Forms to PHP/HTML converter, HTML templates for ThemeForest</p>
-							</div>
-
-						</div><!--// .yui-u -->
-					</div><!--// .yui-gf -->
-
-
-					<div class="yui-gf last">
-						<div class="yui-u first">
-							<h2>Education</h2>
-						</div>
-						<div class="yui-u">
-							<h2>Middle East Technical University - Ankara, Turkey</h2>
-							<h3>Aerospace engineering </h3>
-						</div>
-					</div><!--// .yui-gf -->
-
-
-				</div><!--// .yui-b -->
-			</div><!--// yui-main -->
-		</div><!--// bd -->
-
-		<div id="ft">
-			<p>Alexei Medvedev &mdash; <a href="mailto:lexx.kg@gmail.com">lexx.kg@gmail.com</a> &mdash; <a href="https://t.me/deceptikon">@deceptikon</a></p>
-		</div><!--// footer -->
-
-	</div><!-- // inner -->
-
-
-</div><!--// doc -->
-
-
-</body>
+        <div class="max-w-5xl mx-auto text-center mt-6 no-print">
+            <button
+                onclick="window.print()"
+                class="bg-gray-800 text-white px-8 py-3 rounded-full font-bold shadow-lg hover:bg-gray-700 hover:-translate-y-1 transition-all"
+            >
+                Download PDF
+            </button>
+            <p class="text-gray-400 text-xs mt-4 italic">
+                Optimized for single-page A4 printing.
+            </p>
+        </div>
+    </body>
 </html>
