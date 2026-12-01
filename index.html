@@ -48,11 +48,12 @@
   <h2>Summary</h2>
   <p class="summary">
     Full-stack engineer and technical lead with 20 years across product
-    development, infrastructure and team leadership. Recently took a stalled
-    salon-chain CRM from 30% complete to production as the sole engineer
-    (Next.js, Django), building the delivery process around AI coding agents.
-    Earlier spent 7 years at Mad Devs delivering for fintech, edtech and
-    cloud-native clients.
+    development, infrastructure and team leadership. Currently the sole
+    engineer behind ADL.AI, a Saudi legal AI platform: grounded bilingual
+    answers with verifiable citations, hybrid RAG over the Saudi legal corpus,
+    and an attorney-in-the-loop review queue. Earlier took a stalled salon-chain
+    CRM from 30% complete to production (Next.js, Django) and spent 7 years at
+    Mad Devs delivering for fintech, edtech and cloud-native clients.
   </p>
 </section>
 
@@ -66,7 +67,9 @@
     <div><dt>Infrastructure</dt>
         <dd>Kubernetes, Proxmox, Linux, networking, CI/CD</dd></div>
     <div><dt>AI</dt>
-        <dd>RAG pipelines, pgvector, Ollama, MCP servers, AI-agent development workflows</dd></div>
+        <dd>RAG pipelines (BM25 + dense + RRF, re-ranking), pgvector, citation
+            verification, eval harnesses, MCP servers, AI-agent development
+            workflows</dd></div>
   </dl>
 </section>
 
@@ -75,17 +78,41 @@
 
   <article class="job">
     <div class="job-head">
-      <h3>Tamga (salon-chain CRM) <span class="place">· Product Lead</span></h3>
-      <span class="dates"><span class="todo soft">2026</span> – Present</span>
+      <h3>ADL.AI (Saudi legal AI) <span class="place">· Engineering Lead</span></h3>
+      <span class="dates">2026 – Present</span>
     </div>
     <ul>
-      <li>Took over a project at 30% completion, rewrote it on Next.js and
-          Django, and launched it to production as the sole engineer.</li>
+      <li>Sole engineer building an AI law-firm platform for Saudi law
+          (Companies, Labor, ZATCA, SAMA, PDPL…): grounded answers in Arabic
+          and English with verifiable citations.</li>
+      <li>RAG pipeline over the Saudi legal corpus — hybrid BM25 + dense
+          (BGE-M3) retrieval fused with RRF and re-ranked, deterministic
+          citation verification, and an attorney-in-the-loop review queue on
+          PostgreSQL&nbsp;16 + pgvector; FastAPI backend, Vue 3 RTL-native SPA,
+          Streamlit admin control plane.</li>
+      <li>Model router: ALLaM-7B for sovereign Arabic answers, frontier model
+          for English and complex reasoning; Qwen3 as a cross-lingual legal
+          bridge for retrieval-time keyword translation. Eval suite with
+          attorney-graded golden sets gates every pipeline change in CI.</li>
+      <li>Ran the ALLaM feasibility spike that de-risked the HUMAIN/PIF
+          funding decision: benchmarked ALLaM against frontier models on
+          Saudi legal QA, built a QLoRA fine-tune, and shipped the verdict
+          report that fixed the architecture.</li>
+    </ul>
+  </article>
+
+  <article class="job">
+    <div class="job-head">
+      <h3>Tamga (salon-chain CRM) <span class="place">· Product Lead</span></h3>
+      <span class="dates">2025 – May 2026</span>
+    </div>
+    <ul>
+      <li>Took over a stalled project at 30% completion, rewrote it on Next.js
+          and Django, and launched it to production as the sole engineer.</li>
       <li>Now used by <span class="todo soft">[N salons / N staff / N bookings per month]</span>.</li>
       <li>Built the delivery process around AI coding agents for
           <span class="todo soft">[tests, review, migrations]</span>, achieving
           <span class="todo soft">[release frequency]</span>.</li>
-      <li><span class="todo soft">[One product decision: what you cut or prioritised, and the effect.]</span></li>
     </ul>
   </article>
 
@@ -121,11 +148,14 @@
 
   <article class="job">
     <div class="job-head">
-      <h3><span class="todo soft">[Freelance / own projects]</span></h3>
-      <span class="dates"><span class="todo soft">2023</span> – Dec 2024</span>
+      <h3>Independent AI tooling & open source <span class="place">· Freelance</span></h3>
+      <span class="dates">2023 – Dec 2024</span>
     </div>
     <ul>
-      <li><span class="todo soft">[One line.]</span></li>
+      <li>Built personal AI infrastructure later extracted into open source:
+          an MCP server for a file-based issue &amp; knowledge vault, and a
+          pgvector-based context-aware storage with sync and semantic search.</li>
+      <li><span class="todo soft">[Optional: any paid freelance work worth naming.]</span></li>
     </ul>
   </article>
 
