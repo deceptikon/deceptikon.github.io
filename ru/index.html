@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Алексей Медведев — продакт-лид / Staff Full-Stack инженер</title>
-<meta name="description" content="Резюме Алексея Медведева, продакт-лида и staff full-stack инженера: Next.js, Django, Kubernetes, AI-агентные процессы разработки. Бишкек, Кыргызстан — готов к удалённой работе.">
+<title>Алексей Медведев — Senior Software, AI Systems &amp; Infrastructure Engineer</title>
+<meta name="description" content="Резюме Алексея Медведева — 20 лет в разработке ПО, инфраструктуре Linux/Proxmox и верифицируемых AI-системах (RAG, evals, guardrails). Бишкек, Кыргызстан — готов к удалённой работе.">
 
 <link rel="canonical" href="https://deceptikon.ru/ru/">
 <link rel="alternate" hreflang="en" href="https://deceptikon.ru/">
@@ -23,12 +23,11 @@
 <nav class="toolbar">
   <button type="button" onclick="window.print()">Печать / сохранить в PDF</button>
   <a class="lang" href="../" hreflang="en" lang="en">English version</a>
-  <span class="hint">— мягкая подсветка = догадка, стоит перепроверить (в PDF исчезает).</span>
 </nav>
 
 <header class="cv-head">
   <h1>Алексей Медведев</h1>
-  <p class="role">Продакт-лид / Staff Full-Stack инженер</p>
+  <p class="role">Senior Software, AI Systems &amp; Infrastructure Engineer</p>
 
   <p class="contact">
     <span>Бишкек, Кыргызстан (UTC+6)</span>
@@ -46,28 +45,32 @@
 <section id="summary">
   <h2>Профиль</h2>
   <p class="summary">
-    Full-stack инженер и технический лид: 20 лет в разработке продуктов,
-    инфраструктуре и руководстве командами. Сейчас — единственный инженер
-    ADL.AI, саудовской legal AI платформы: обоснованные двуязычные ответы с
-    проверяемыми ссылками, гибридный RAG по корпусу саудовского права и
-    очередь ревью «адвокат-в-контуре». Ранее довёл застрявшую CRM сети салонов
-    из 30% готовности до продакшена (Next.js, Django), 7 лет в Mad Devs —
-    проекты для клиентов в финтехе, edtech и cloud-native.
+    Инженер ПО, AI-систем и инфраструктуры: 20 лет в разработке продуктов,
+    администрировании Linux/сетей и техническом руководстве. Последний проект —
+    единственный инженер ADL.AI (май–ноябрь 2026), платформы саудовского legal AI
+    с детерминированной верификацией цитат, суверенным роутингом моделей,
+    CI eval-гейтами и очередью ревью «адвокат-в-контуре». Ранее в «Кыргыз темир
+    жолу» настраивал фаерволы, переносил сервисы на Proxmox и восстанавливал
+    MQ-каналы мейнфрейма; запустил CRM на Next.js/Django из застрявшего проекта,
+    7 лет работал в Mad Devs. Развиваюсь в сторону безопасности AI-систем,
+    безопасности приложений и защиты инфраструктуры.
   </p>
 </section>
 
 <section id="skills">
   <h2>Навыки</h2>
   <dl class="skills">
+    <div><dt>AI и верификация</dt>
+        <dd>RAG-пайплайны (BM25 + dense + RRF, реранкинг), детерминированная
+            верификация цитат, guardrails и eval-харнессы, роутинг суверенных и
+            frontier-моделей, pgvector, MCP-серверы</dd></div>
+    <div><dt>Инфра и безопасность</dt>
+        <dd>Linux, Proxmox, Kubernetes, фаерволы и сетевая безопасность
+            (обучение CCNA), CI/CD, мейнфрейм (Hercules)</dd></div>
+    <div><dt>Бэкенд</dt>
+        <dd>Python (FastAPI, Django), Node.js, PostgreSQL, GraphQL, REST</dd></div>
     <div><dt>Фронтенд</dt>
         <dd>TypeScript, React / Next.js, Vue 2 / Vue 3, микро-фронтенды</dd></div>
-    <div><dt>Бэкенд</dt>
-        <dd>Python / Django, Node.js, GraphQL, PostgreSQL, REST</dd></div>
-    <div><dt>Инфраструктура</dt>
-        <dd>Kubernetes, Proxmox, Linux, сети, CI/CD</dd></div>
-    <div><dt>AI</dt>
-        <dd>RAG-пайплайны (BM25 + dense + RRF, реранкинг), pgvector, верификация
-            цитат, eval-харнессы, MCP-серверы, процессы разработки с AI-агентами</dd></div>
   </dl>
 </section>
 
@@ -76,60 +79,51 @@
 
   <article class="job">
     <div class="job-head">
-      <h3>ADL.AI (саудовский legal AI) <span class="place">· инженерный лид</span></h3>
-      <span class="dates">2026 — наст. время</span>
+      <h3>ADL.AI (саудовский legal AI) <span class="place">· инженерный лид (контракт)</span></h3>
+      <span class="dates">май 2026 — нояб 2026</span>
     </div>
     <ul>
-      <li>Единственный инженер платформы «AI-юридическая фирма» по праву
-          Саудовской Аравии (Companies, Labor, ZATCA, SAMA, PDPL…):
-          обоснованные ответы на арабском и английском с проверяемыми
-          ссылками на статьи.</li>
-      <li>RAG-пайплайн по корпусу саудовского права — гибридный поиск BM25 +
-          dense (BGE-M3), слияние через RRF и реранкинг, детерминированная
-          верификация цитат и очередь ревью «адвокат-в-контуре» на
-          PostgreSQL&nbsp;16 + pgvector; бэкенд FastAPI, RTL-native SPA на
-          Vue 3, админ-панель на Streamlit.</li>
-      <li>Роутер моделей: ALLaM-7B для суверенных арабских ответов, frontier
-          модель для английского и сложных задач; Qwen3 как кросс-языковой
-          юридический мост для перевода ключевых слов на этапе поиска.
-          Eval-харнесс с адвокатскими golden-сетями гейтит каждое изменение
-          пайплайна в CI.</li>
-      <li>Провёл feasibility-спайк по ALLaM, снявший риск решения о
-          финансировании HUMAIN/PIF: бенчмарки ALLaM против frontier-моделей
-          на саудовских юридических QA, QLoRA-файнтюн и отчёт с вердиктом,
-          зафиксировавший архитектуру.</li>
+      <li>Единственный инженер платформы юридического поиска по праву Саудовской
+          Аравии (Companies, Labor, ZATCA, SAMA, PDPL): обоснованные ответы на
+          арабском и английском с проверяемыми ссылками на статьи.</li>
+      <li>Построил пайплайн поиска и верификации — гибридный BM25 + dense
+          (BGE-M3), слияние через RRF и реранкинг, детерминированная проверка
+          цитат по исходным нормам и очередь ревью «адвокат-в-контуре» на
+          PostgreSQL&nbsp;16 + pgvector (FastAPI, RTL-native SPA на Vue 3,
+          админ-панель на Streamlit).</li>
+      <li>Реализовал роутер моделей: суверенный инференс ALLaM-7B для арабского,
+          frontier-модели для сложного анализа, Qwen3 для кросс-языкового
+          перевода юридических терминов при поиске и golden eval-набор с
+          проверкой адвокатами в качестве гейта в CI.</li>
+      <li>Провёл бенчмаркинг ALLaM против frontier-моделей и QLoRA-файнтюн на
+          саудовских юридических QA для фиксации продакшен-архитектуры.</li>
     </ul>
   </article>
 
   <article class="job">
     <div class="job-head">
-      <h3>Tamga (CRM сети салонов) <span class="place">· продакт-лид</span></h3>
+      <h3>Tamga (CRM сети салонов) <span class="place">· продакт-лид (контракт)</span></h3>
       <span class="dates">2025 — май 2026</span>
     </div>
     <ul>
-      <li>Принял застрявший проект на 30% готовности, переписал его на Next.js
-          и Django и запустил в продакшен как единственный инженер.</li>
-      <li>Сейчас используют <span class="todo soft">[N салонов / N сотрудников / N бронирований в месяц]</span>.</li>
-      <li>Процесс разработки построен вокруг AI-агентов
-          <span class="todo soft">[тесты, ревью, миграции]</span> —
-          <span class="todo soft">[частота релизов]</span>.</li>
+      <li>Принял застрявший проект на ~30% готовности, переписал на Next.js и
+          Django и вывел в продакшен как единственный инженер.</li>
+      <li>Построил процесс разработки вокруг AI-агентов для автотестов,
+          код-ревью и миграций БД.</li>
     </ul>
   </article>
 
   <article class="job">
     <div class="job-head">
       <h3>Кыргыз темир жолу <span class="place">· ведущий системный администратор</span></h3>
-      <span class="dates">дек 2024 — янв 2026</span>
+      <span class="dates">дек 2024 — 2025</span>
     </div>
     <ul>
-      <li><span class="todo soft">[N]</span> виртуальных машин на Proxmox:
-          <span class="todo soft">[какие системы]</span> для
-          <span class="todo soft">[N пользователей]</span>.</li>
-      <li>Поддержка мейнфрейм-нагрузок на Hercules для
-          <span class="todo soft">[какие legacy-системы]</span>.</li>
-      <li>Усиление сетевой безопасности уровня CCNA:
-          <span class="todo soft">[что именно было изменено]</span>.</li>
-      <li><span class="todo soft">[Одно улучшение: миграция, бэкапы, uptime, время восстановления.]</span></li>
+      <li>Переносил legacy-инфраструктуру на виртуализацию Proxmox, настраивал и
+          усиливал правила фаерволов и сетевую конфигурацию.</li>
+      <li>Разбирал и восстанавливал работу MQ-каналов на мейнфрейм-узле Hercules
+          для критического межгосударственного обмена после ухода прежнего
+          специалиста.</li>
     </ul>
   </article>
 
@@ -156,7 +150,6 @@
       <li>Личная AI-инфраструктура, позже вынесенная в open source: MCP-сервер
           для файловой системы задач и базы знаний, pgvector-хранилище с
           синхронизацией и семантическим поиском контекста.</li>
-      <li><span class="todo soft">[Опционально: коммерческий фриланс, который стоит назвать.]</span></li>
     </ul>
   </article>
 
@@ -166,11 +159,6 @@
       <span class="dates">2016 — 2023</span>
     </div>
     <ul>
-      <li><strong>Zentist</strong> (финтех, США): заменил
-          <span class="todo soft">[legacy-компонент]</span> на
-          <span class="todo soft">[новый стек]</span> — это
-          <span class="todo soft">[стабилизировало продукт / позволило выпустить релиз]</span>
-          перед раундом инвестиций.</li>
       <li><strong>Teacherly</strong>: с нуля построил real-time совместную работу
           с презентациями на canvas поверх WebSockets — альтернатива PowerPoint.</li>
       <li><strong>TriggerMesh</strong>: визуальный редактор потоков данных для
@@ -195,15 +183,16 @@
 
 <section id="education">
   <h2>Образование</h2>
-  <p class="education">Аэрокосмическая инженерия, Middle East Technical University (METU), Анкара. Обучение CCNA, Cisco Academy, 2024.</p>
+  <p class="education">Аэрокосмическая инженерия (незаконченное высшее), Middle East Technical University (METU), Анкара. Курс CCNA, Cisco Networking Academy, 2024 (без сертификата).</p>
 </section>
 
 <section id="languages">
   <h2>Языки</h2>
   <ul class="plain">
     <li>Русский — родной</li>
-    <li>Английский — <span class="todo soft">[B2/C1]</span></li>
-    <li>Кыргызский — <span class="todo soft">[уровень]</span></li>
+    <li>Кыргызский — второй родной</li>
+    <li>Турецкий — свободно</li>
+    <li>Английский — рабочий уровень (свободное чтение и письмо)</li>
   </ul>
 </section>
 

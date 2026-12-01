@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Alexei Medvedev — Product Lead / Staff Full-Stack Engineer</title>
-<meta name="description" content="CV of Alexei Medvedev, product lead and staff full-stack engineer: Next.js, Django, Kubernetes, AI-agent workflows. Bishkek, Kyrgyzstan — open to remote.">
+<title>Alexei Medvedev — Senior Software, AI Systems &amp; Infrastructure Engineer</title>
+<meta name="description" content="CV of Alexei Medvedev — 20 years across full-stack engineering, Linux/Proxmox infrastructure, and verifiable AI systems (RAG, evals, guardrails). Bishkek, Kyrgyzstan — open to remote.">
 
 <link rel="canonical" href="https://deceptikon.ru/">
 <link rel="alternate" hreflang="en" href="https://deceptikon.ru/">
@@ -24,12 +24,11 @@
 <nav class="toolbar">
   <button type="button" onclick="window.print()">Print / Save as PDF</button>
   <a class="lang" href="ru/" hreflang="ru" lang="ru">Русская версия</a>
-  <span class="hint">— soft highlight = a guess worth double-checking (it disappears in the PDF).</span>
 </nav>
 
 <header class="cv-head">
   <h1>Alexei Medvedev</h1>
-  <p class="role">Product Lead / Staff Full-Stack Engineer</p>
+  <p class="role">Senior Software, AI Systems &amp; Infrastructure Engineer</p>
 
   <p class="contact">
     <span>Bishkek, Kyrgyzstan (UTC+6)</span>
@@ -47,29 +46,32 @@
 <section id="summary">
   <h2>Summary</h2>
   <p class="summary">
-    Full-stack engineer and technical lead with 20 years across product
-    development, infrastructure and team leadership. Currently the sole
-    engineer behind ADL.AI, a Saudi legal AI platform: grounded bilingual
-    answers with verifiable citations, hybrid RAG over the Saudi legal corpus,
-    and an attorney-in-the-loop review queue. Earlier took a stalled salon-chain
-    CRM from 30% complete to production (Next.js, Django) and spent 7 years at
-    Mad Devs delivering for fintech, edtech and cloud-native clients.
+    Software, AI systems, and infrastructure engineer with 20 years across
+    product delivery, Linux/network administration, and technical leadership.
+    Most recently served as sole engineer for ADL.AI (May–Nov 2026), building a
+    Saudi legal AI platform focused on deterministic citation verification,
+    sovereign model routing, CI eval gates, and attorney-in-the-loop review.
+    Previously hardened firewalls, migrated services to Proxmox, and restored
+    legacy mainframe MQ communications at Kyrgyz Railways, shipped a production
+    Next.js/Django CRM from a stalled codebase, and spent 7 years at Mad Devs.
+    Moving toward AI security, application security, and infrastructure hardening.
   </p>
 </section>
 
 <section id="skills">
   <h2>Skills</h2>
   <dl class="skills">
+    <div><dt>AI &amp; Verification</dt>
+        <dd>RAG pipelines (BM25 + dense + RRF, re-ranking), deterministic
+            citation verification, LLM guardrails &amp; eval harnesses,
+            sovereign/frontier model routing, pgvector, MCP servers</dd></div>
+    <div><dt>Infra &amp; Security</dt>
+        <dd>Linux, Proxmox, Kubernetes, firewalls &amp; network hardening
+            (CCNA training), CI/CD, mainframe (Hercules)</dd></div>
+    <div><dt>Backend</dt>
+        <dd>Python (FastAPI, Django), Node.js, PostgreSQL, GraphQL, REST</dd></div>
     <div><dt>Frontend</dt>
         <dd>TypeScript, React / Next.js, Vue 2 / Vue 3, micro-frontends</dd></div>
-    <div><dt>Backend</dt>
-        <dd>Python / Django, Node.js, GraphQL, PostgreSQL, REST</dd></div>
-    <div><dt>Infrastructure</dt>
-        <dd>Kubernetes, Proxmox, Linux, networking, CI/CD</dd></div>
-    <div><dt>AI</dt>
-        <dd>RAG pipelines (BM25 + dense + RRF, re-ranking), pgvector, citation
-            verification, eval harnesses, MCP servers, AI-agent development
-            workflows</dd></div>
   </dl>
 </section>
 
@@ -78,57 +80,52 @@
 
   <article class="job">
     <div class="job-head">
-      <h3>ADL.AI (Saudi legal AI) <span class="place">· Engineering Lead</span></h3>
-      <span class="dates">2026 – Present</span>
+      <h3>ADL.AI (Saudi legal AI) <span class="place">· Engineering Lead (Contract)</span></h3>
+      <span class="dates">May 2026 – Nov 2026</span>
     </div>
     <ul>
-      <li>Sole engineer building an AI law-firm platform for Saudi law
-          (Companies, Labor, ZATCA, SAMA, PDPL…): grounded answers in Arabic
-          and English with verifiable citations.</li>
-      <li>RAG pipeline over the Saudi legal corpus — hybrid BM25 + dense
-          (BGE-M3) retrieval fused with RRF and re-ranked, deterministic
-          citation verification, and an attorney-in-the-loop review queue on
-          PostgreSQL&nbsp;16 + pgvector; FastAPI backend, Vue 3 RTL-native SPA,
-          Streamlit admin control plane.</li>
-      <li>Model router: ALLaM-7B for sovereign Arabic answers, frontier model
-          for English and complex reasoning; Qwen3 as a cross-lingual legal
-          bridge for retrieval-time keyword translation. Eval suite with
-          attorney-graded golden sets gates every pipeline change in CI.</li>
-      <li>Ran the ALLaM feasibility spike that de-risked the HUMAIN/PIF
-          funding decision: benchmarked ALLaM against frontier models on
-          Saudi legal QA, built a QLoRA fine-tune, and shipped the verdict
-          report that fixed the architecture.</li>
+      <li>Sole engineer building an AI legal-research platform for Saudi
+          regulatory domains (Companies, Labor, ZATCA, SAMA, PDPL): grounded
+          bilingual answers in Arabic and English with verifiable citations.</li>
+      <li>Built the retrieval and verification pipeline — hybrid BM25 + dense
+          (BGE-M3) search fused with RRF and re-ranked, deterministic citation
+          validation against source clauses, and an attorney-in-the-loop review
+          queue on PostgreSQL&nbsp;16 + pgvector (FastAPI backend, Vue 3
+          RTL-native SPA, Streamlit admin plane).</li>
+      <li>Implemented a model router separating sovereign Arabic inference
+          (ALLaM-7B) from frontier reasoning models, with Qwen3 for cross-lingual
+          legal keyword translation and an attorney-graded golden eval suite
+          gating every pipeline change in CI.</li>
+      <li>Conducted ALLaM feasibility benchmarking and QLoRA fine-tuning against
+          frontier models on Saudi legal QA to establish the production
+          architecture.</li>
     </ul>
   </article>
 
   <article class="job">
     <div class="job-head">
-      <h3>Tamga (salon-chain CRM) <span class="place">· Product Lead</span></h3>
+      <h3>Tamga (salon-chain CRM) <span class="place">· Product Lead (Contract)</span></h3>
       <span class="dates">2025 – May 2026</span>
     </div>
     <ul>
-      <li>Took over a stalled project at 30% completion, rewrote it on Next.js
+      <li>Took over a stalled project at ~30% completion, rebuilt it on Next.js
           and Django, and launched it to production as the sole engineer.</li>
-      <li>Now used by <span class="todo soft">[N salons / N staff / N bookings per month]</span>.</li>
-      <li>Built the delivery process around AI coding agents for
-          <span class="todo soft">[tests, review, migrations]</span>, achieving
-          <span class="todo soft">[release frequency]</span>.</li>
+      <li>Built the delivery workflow around AI coding agents for automated
+          tests, code review, and database migrations.</li>
     </ul>
   </article>
 
   <article class="job">
     <div class="job-head">
       <h3>Kyrgyz Railways <span class="place">· Lead System Administrator</span></h3>
-      <span class="dates">Dec 2024 – Jan 2026</span>
+      <span class="dates">Dec 2024 – 2025</span>
     </div>
     <ul>
-      <li>Ran <span class="todo soft">[N]</span> VMs on Proxmox supporting
-          <span class="todo soft">[which systems]</span> for
-          <span class="todo soft">[N users]</span>.</li>
-      <li>Maintained mainframe workloads on Hercules for
-          <span class="todo soft">[which legacy systems]</span>.</li>
-      <li>Hardened network security to <span class="todo soft">[CCNA-level scope: what was changed]</span>.</li>
-      <li><span class="todo soft">[One improvement: migration, backups, uptime, recovery time.]</span></li>
+      <li>Migrated legacy services onto Proxmox virtualization and hardened
+          perimeter firewall rules and network configurations.</li>
+      <li>Investigated and restored failing MQ communication channels on a
+          Hercules mainframe node supporting critical cross-border railway
+          messaging after prior specialist turnover.</li>
     </ul>
   </article>
 
@@ -148,14 +145,13 @@
 
   <article class="job">
     <div class="job-head">
-      <h3>Independent AI tooling & open source <span class="place">· Freelance</span></h3>
+      <h3>Independent AI tooling &amp; open source <span class="place">· Freelance</span></h3>
       <span class="dates">2023 – Dec 2024</span>
     </div>
     <ul>
       <li>Built personal AI infrastructure later extracted into open source:
           an MCP server for a file-based issue &amp; knowledge vault, and a
           pgvector-based context-aware storage with sync and semantic search.</li>
-      <li><span class="todo soft">[Optional: any paid freelance work worth naming.]</span></li>
     </ul>
   </article>
 
@@ -165,11 +161,6 @@
       <span class="dates">2016 – 2023</span>
     </div>
     <ul>
-      <li><strong>Zentist</strong> (US fintech): replaced
-          <span class="todo soft">[legacy component]</span> with
-          <span class="todo soft">[new stack]</span>, which
-          <span class="todo soft">[stabilised the product / enabled a release]</span>
-          ahead of its funding round.</li>
       <li><strong>Teacherly</strong>: built a real-time collaborative presentation
           canvas over WebSockets from scratch — a PowerPoint alternative.</li>
       <li><strong>TriggerMesh</strong>: built a visual data-flow designer for
@@ -195,15 +186,16 @@
 
 <section id="education">
   <h2>Education</h2>
-  <p class="education">Aerospace Engineering, Middle East Technical University (METU), Ankara. CCNA training, Cisco Academy, 2024.</p>
+  <p class="education">Aerospace Engineering (incomplete degree), Middle East Technical University (METU), Ankara. CCNA coursework, Cisco Networking Academy, 2024 (non-certified).</p>
 </section>
 
 <section id="languages">
   <h2>Languages</h2>
   <ul class="plain">
     <li>Russian — native</li>
-    <li>English — <span class="todo soft">[B2/C1]</span></li>
-    <li>Kyrgyz — <span class="todo soft">[level]</span></li>
+    <li>Kyrgyz — native / bilingual</li>
+    <li>Turkish — fluent</li>
+    <li>English — professional working proficiency (fluent reading &amp; writing)</li>
   </ul>
 </section>
 
